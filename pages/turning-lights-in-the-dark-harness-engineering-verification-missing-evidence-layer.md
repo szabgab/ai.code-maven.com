@@ -1,5 +1,5 @@
 ---
-title: Turning Lights in the Dark: Harness Engineering, Verification & Missing Evidence Layer
+title: "Turning Lights in the Dark: Harness Engineering, Verification & Missing Evidence Layer"
 timestamp: 2026-12-10T09:30:01
 author:
 published: true
